@@ -1,5 +1,4 @@
-![](http://ha3.eu/public/mc-mods/branding/matmos.png)
-
+<a href='http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1274487-matmos-r26-environmental-sound-atmosphere'>![](http://ha3.eu/public/mc-mods/branding/matmos.png)</a>
 ---
 
 ### Instructions for 1.7+
