@@ -1,6 +1,7 @@
 ---
 ![](http://image.noelshack.com/fichiers/2012/32/1344800636-logo-aftereffect.png)
-### Author: [Lzn02](http://www.minecraftforum.net/members/Lzn02/threads)
+### Author:
+**[Lzn02](http://www.minecraftforum.net/members/Lzn02/threads)**
 ### Description:
 > Rhapsodia's goal is to enhance the audio experience in Minecraft.
 > So, now the rain looks like rain, thunder is thundering hard, or you can drink your potion without sounding like > your grand-ma while she eats her soup.
