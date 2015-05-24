@@ -6,7 +6,8 @@
 1. Download and install [LiteLoader](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290155-liteloader-for-minecraft-1-7-10) for the version of Minecraft you wish to play on.
 2. Download the latest version of MAtmos (links below) and place in your '.minecraft/mods' folder.
 3. Download a soundpack (links below) and place in your '.minecraft/resourcepacks' folder.
-4. Run minecraft (selecting the LiteLoader profile created in step 1), and be sure to add the soundpack from within Minecraft's resourcepack selection screen.
+4. Run minecraft, selecting the LiteLoader profile created in step 1.
+5. Within Minecraft's resourcepack menu, select your soundpack from step 3.
 
 ### MAtmos Downloads for 1.7+
 * [MAtmos r28 for mc1.7.10](http://minecraft.ha3.eu/relink/?file=matmos/bin/MAtmos_r28b__1_7_10__no_expansions.zip)
