@@ -8,9 +8,13 @@
 4. Run minecraft, selecting the LiteLoader profile created in step 1.
 5. Within Minecraft's resourcepack menu, select your soundpack from step 3.
 
+---
+
 ### MAtmos Downloads for 1.7+
 * [MAtmos r28 for mc1.7.10](http://minecraft.ha3.eu/relink/?file=matmos/bin/MAtmos_r28b__1_7_10__no_expansions.zip)
 * [MAtmos r29 (unofficial beta) for mc1.8](https://github.com/dags-/MAtmos/releases)
+
+---
 
 ### SoundPacks for 1.7+
 * [Minecraft Sound Improvement](https://github.com/dags-/MAtmos/wiki/SoundPack:-MSI)
