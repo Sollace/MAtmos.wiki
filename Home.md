@@ -6,7 +6,7 @@
 2. Download the latest version of MAtmos (links below) and place in your '.minecraft/mods' folder.
 3. Download a soundpack (links below) and place in your '.minecraft/resourcepacks' folder.
 4. Run minecraft, selecting the LiteLoader profile created in step 1.
-5. Within Minecraft's resourcepack menu, select your soundpack from step 3.
+5. Within Minecraft's resourcepack menu, select your soundpack(s).
 
 ### MAtmos Downloads for 1.7+
 * [MAtmos r29 (unofficial beta) for mc1.7.10](https://github.com/dags-/MAtmos/releases/tag/1.7.10-v29UnOff-beta3)
