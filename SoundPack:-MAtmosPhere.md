@@ -5,7 +5,7 @@
 dags
 
 ### Desription:
-> Randomly generated atmospheric music.<br>
+> Randomly generated atmospheric music. Currently only adds cave/underground atmospheric music.<br>
 > (This is an incomplete experiment!).
 
 ### Links:
