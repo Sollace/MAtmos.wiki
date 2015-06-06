@@ -9,8 +9,8 @@
 5. Within Minecraft's resourcepack menu, select your soundpack(s).
 
 ### MAtmos Downloads for 1.7+
-* [MAtmos r29 (unofficial beta) for mc1.7.10](https://github.com/dags-/MAtmos/releases/tag/1.7.10-v29UnOff-beta3)
-* [MAtmos r29 (unofficial beta) for mc1.8](https://github.com/dags-/MAtmos/releases/tag/1.8-v29UnOff-beta3)
+* [MAtmos r29 (unofficial beta) for mc1.7.10](https://github.com/dags-/MAtmos/releases/tag/1.7.10-v29ub4)
+* [MAtmos r29 (unofficial beta) for mc1.8](https://github.com/dags-/MAtmos/releases/tag/1.8-v29ub4)
 
 ### SoundPacks for 1.7+
 * [Minecraft Sound Improvement](https://github.com/dags-/MAtmos/wiki/SoundPack:-MSI)
