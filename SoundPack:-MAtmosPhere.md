@@ -1,5 +1,5 @@
 # MAtmosPhere
-![](https://dags.me/logos/matmosphere.png)
+![](https://daflight.dags.me/logos/matmosphere.png)
 
 ### Author:
 dags
@@ -9,4 +9,4 @@ dags
 > (This is an incomplete experiment!).
 
 ### Links:
-[Downlod: MAtmosPhere-1.0](https://dags.me/.dl/MAtmosPhere-1.0.zip)
+[Downlod: MAtmosPhere-1.0](http://daflight.dags.me/.dl/MAtmosPhere-1.0.zip)
