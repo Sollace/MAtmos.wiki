@@ -14,7 +14,7 @@
 
 ### SoundPacks for 1.7+
 * [Minecraft Sound Improvement](https://github.com/dags-/MAtmos/wiki/SoundPack:-MSI)
-* [Rhapsodia](https://github.com/dags-/MAtmos/wiki/SoundPack:-Rhapsodia)
+* [Rhapsodia](https://github.com/Orhideous/rhapsodia)
 * [MAtmosPhere](https://github.com/dags-/MAtmos/wiki/SoundPack:-MAtmosPhere)
 
 ** SOME LINKS ARE CURRENTLY BROKEN, SORRY! **
