@@ -19,7 +19,7 @@ Important Note: These are development builds. If you encounter any problems be s
 
 * [LiteLoader 1.7.10 and below](http://www.liteloader.com/download)
 * [LiteLoader 1.8](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.8/)
-* [LiteLoader1.8.9](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.8.9/)
+* [LiteLoader 1.8.9](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.8.9/)
 * [LiteLoader 1.9](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.9/)
 
 ### SoundPacks
