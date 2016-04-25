@@ -23,6 +23,7 @@ Important Note: These are development builds. If you encounter any problems be s
 * [LiteLoader 1.9](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.9/)
 
 ### SoundPacks
+* MAtmos Default (alongside mod downloads)
 * [Minecraft Sound Improvement](https://github.com/Sollace/MAtmos/wiki/SoundPack:-MSI)
 * [Rhapsodia](https://github.com/Orhideous/rhapsodia)
 * [MAtmosPhere](https://github.com/dags-/MAtmos/wiki/SoundPack:-MAtmosPhere)
