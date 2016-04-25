@@ -1,4 +1,5 @@
-<a href='http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1274487-matmos-r26-environmental-sound-atmosphere'>![](http://ha3.eu/public/mc-mods/branding/matmos.png)</a>
+<a href='https://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1274487-matmos-r26-environmental-sound-atmosphere'>![MAtmos](https://ha3.eu/public/mc-mods/branding/matmos.png)</a>
+
 ---
 
 ### Installation Instructions
@@ -15,7 +16,7 @@
 * [MAtmos r30 for mc1.9](https://github.com/Sollace/MAtmos/releases/tag/r30c)
 
 ### LiteLoader Downloads
-Important Note: These are development builds. If you encounter any problems be sure to report them to Mumfrey at the [Official LiteLoader Thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290155-liteloader-for-minecraft-1-7-10)
+Important Note: These are development builds. If you encounter any problems be sure to report them to Mumfrey at the [Official LiteLoader Thread](https://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290155-liteloader-for-minecraft-1-7-10)
 
 * [LiteLoader 1.7.10 and below](http://www.liteloader.com/download)
 * [LiteLoader 1.8](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.8/)
