@@ -15,6 +15,7 @@
 * [MAtmos r29 for mc1.8.9](https://github.com/Sollace/MAtmos/releases/tag/r29c)
 * [MAtmos r30 for mc1.9](https://github.com/Sollace/MAtmos/releases/tag/r30d)
 * [MAtmos r31 for mc1.9.4](https://github.com/Sollace/MAtmos/releases/tag/r31)
+* [MAtmos r32 for mc1.10](https://github.com/Sollace/MAtmos/releases/tag/r32)
 
 ### LiteLoader Downloads
 Important Note: These are development builds. If you encounter any problems be sure to report them to Mumfrey at the [Official LiteLoader Thread](https://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290155-liteloader-for-minecraft-1-7-10)
