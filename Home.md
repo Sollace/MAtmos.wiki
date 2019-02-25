@@ -4,6 +4,9 @@
 
 # [Official Website](http://minecraft.ha3.eu/matmos/)
 
+[![](https://img.youtube.com/vi/Z4Zu4kvyDHU/0.jpg)](https://www.youtube.com/watch?v=Z4Zu4kvyDHU)
+
+
 Matmos is a sound atmosphere generator built for Minecraft. Whenever you join a multiplayer server or single-player world, Matmos will search your surroundings and generates a soundscape of natural noises to match. Find yourself in deep, dark cave under miles of rock? Expect water drops echoing in the darkness, or the distant rumble of stone sliding down an old shaft.
 
 Exploring the forest? Let the sound of birds chirping and singing join you on your leasurely stroll, or have the sounds of wolves howling and panting as they chase you in the light of the full moon.
