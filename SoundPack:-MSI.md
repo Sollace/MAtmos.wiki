@@ -1,6 +1,7 @@
 ---
 # Minecraft Sound Improvement
-<a href='https://youtu.be/OnUeix34Qc4'>![](https://ha3.eu/public/mc-mods/branding/matmos.png)</a>
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OnUeix34Qc4/0.jpg)](https://www.youtube.com/watch?v=OnUeix34Qc4)
 ### Author:
 **[Colonel_Oneill](http://www.minecraftforum.net/members/Colonel_Oneill)**
 
