@@ -1,6 +1,6 @@
 ---
 # Minecraft Sound Improvement
-<a href='https://youtu.be/OnUeix34Qc4'>![](http://i.imgur.com/JQimyYM.gif)</a>
+<a href='https://youtu.be/OnUeix34Qc4'>![](http://i.imgur.com/JQimyYM.gif?1)</a>
 ### Author:
 **[Colonel_Oneill](http://www.minecraftforum.net/members/Colonel_Oneill)**
 
